@@ -81,7 +81,7 @@ export default function Calculator() {
     <div className="calc-wrap">
       <div className="calculator">
         <div className="top-bar">
-          <span className="brand">fx-CLAUDE 991</span>
+          <span className="brand">fx-AMOL 991</span>
           <div className="solar-strip" />
         </div>
 
